@@ -10,7 +10,9 @@ This project involved dissecting and analyzing a two-stage rotary vane vacuum pu
 
 ## Dissection Materials
 
-[Watch us take apart the Rotary Pump!](https://drive.google.com/drive/home?dmr=1&ec=wgc-drive-hero-goto)
+## Dissection Video
+
+[Watch the Full Rotary Pump Dissection](https://drive.google.com/file/d/1BoTR0ygx7-umnwYDB0TK_7d3A4EU5U-g/view?usp=sharing)
 
 ## Team and Project Overview
 
