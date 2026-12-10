@@ -66,8 +66,6 @@ Rationale: a low modulus gives large deflection for a given stress, and the mate
 
 #### 3. Loads and boundary conditions
 
-![Loads and boundary conditions in ANSYS](images/bc_load.png)
-
 - Fixed support on the upper 0.4 in of the drive, per Figure 3.
 - Force F = T/L = 600/21 = 28.57 lbf in the Z direction (the width direction), applied on the end face of the bar.
 - Linear static analysis in US Customary units, large deflection off.
