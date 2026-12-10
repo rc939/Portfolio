@@ -31,7 +31,7 @@ Baseline: M42 steel, L = 16 in, h = 0.45 in, b = 0.5 in, T = 600 in-lbf (F = T/L
 | Maximum normal stress | 35.56 ksi | about 45.9 ksi |
 | Load point deflection | 0.421 in | about 0.43 in |
 
-![Baseline normal stress](images/baselinennormalstress.png)
+![Baseline normal stress](images/baselinenormalstress.png)
 
 ![Baseline deformation](images/benchmarkdeformation.png)
 
