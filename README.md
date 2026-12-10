@@ -72,7 +72,7 @@ The FEM deflection (about 0.43 in) is about 2% above the hand value (0.421 in). 
 | Tensile strength | 76.9 ksi |
 | Fracture toughness KIC | 24.2 ksi√in |
 | Fatigue strength, 10⁵ cycles, R = −1 | 30 ksi |
-| Density | about 0.101 lb/in³ |
+| Density | 0.1-.102 lb/in³ |
 
 Rationale: a low modulus gives large deflection for a given stress, and the material is light, cheap and machines well. Its main weaknesses are modest fatigue strength and weaker corrosion resistance than stainless steel.
 
