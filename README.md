@@ -1,6 +1,6 @@
 # Portfolio
 
-## Fluid-Mechanical Dissection
+## MAE 3230 Fluid-Mechanical Dissection
 
 ### Project Video
 [Watch our vacuum pump explanation](https://youtu.be/VFLgb_qj3Gg)
