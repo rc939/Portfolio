@@ -18,8 +18,6 @@ During the physical dissection, I primarily worked on extracting the two-stage r
 
 ## MAE 3270 Design Project: 3/8 in Drive Indicating Torque Wrench
 
-*Fall 2026 Ryan Cruz
-
 ### 5.1 The Baseline Design
 
 #### 5.1.1 Results
