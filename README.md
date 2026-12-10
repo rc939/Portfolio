@@ -31,9 +31,9 @@ Baseline: M42 steel, L = 16 in, h = 0.45 in, b = 0.5 in, T = 600 in-lbf (F = T/L
 | Maximum normal stress | 35.56 ksi | about 45.9 ksi |
 | Load point deflection | 0.421 in | about 0.43 in |
 
-![Baseline normal stress, X axis](images/baseline_stress.png)
+![Baseline normal stress](images/baselinennormalstress.png)
 
-![Baseline directional deformation, Z axis](images/baseline_deflection.png)
+![Baseline deformation](images/benchmarkdeformation.png)
 
 Hand calculation: the handle is a cantilever with the load at distance L. The maximum stress is 6T/(bh²) and the deflection is 4TL²/(Ebh³).
 
@@ -53,7 +53,9 @@ The FEM deflection (about 0.43 in) is about 2% above the hand value (0.421 in). 
 
 **1. CAD Model**
 
-![CAD model with dimensions](images/cad.png)
+![Bar width dimensions](images/width3270.png)
+![Bar length dimensions](images/length3270.png)
+![Bar height dimensions](images/height3270.png)
 
 | Parameter | Value |
 |---|---|
@@ -79,15 +81,14 @@ Rationale: a low modulus gives large deflection for a given stress, and the mate
 
 **3. Loads and Boundary Conditions**
 
-![Loads and boundary conditions in ANSYS](images/bc_load.png)
-
 - Fixed support on the upper 0.4 in of the drive.
 - Force F = T/L = 600/21 = 28.57 lbf in the Z direction, applied on the end face of the bar.
 - Linear static analysis in US Customary units, large deflection off.
 
-**4. Contour Plot of Maximum Normal Stress (X Axis)**
+**4. Contour Plot of Maximum Normal Stress (X-axis) and Maximum Deformation (Z-axis)**
 
-![Normal stress contour](images/stress_contour.png)
+![Redesign normal stress](images/normalstressredesign.png)
+![Redesign CAD deformation](images/deformationredesign.png)
 
 **5. FEM Results**
 
@@ -128,12 +129,12 @@ I would look at the full life-cycle impact: the energy and emissions of producin
 
 **2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
 
-I would need the relevant standards for torque tools (such as ISO 6789 for accuracy and calibration) and how repeatability is verified over the product life. I simplified the mechanics here, so I would need to study stress concentrations at the drive, contact and friction at the indicator, thermal effects on the reading, and fatigue under real variable loading. On the manufacturing side I would need design for manufacturing and assembly, heat treatment and surface finishing, tolerancing, supply chain and cost estimation, and quality testing. Product liability, patents and project management skills would also be needed.
+I would need the relevant standards for torque tools (such as ISO 6789 for accuracy and calibration) and how repeatability is verified over the product life. I simplified the mechanics here, so I would need to study stress concentrations at the drive, contact and friction at the indicator, thermal effects on the reading, and fatigue under real variable loading. On the manufacturing side, I would need design for manufacturing and assembly, heat treatment and surface finishing, tolerancing, supply chain and cost estimation, and quality testing. Product liability, patents, and project management skills would also be needed.
 
 **3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?**
 
-I would start with primary sources: ASTM and ISO standards, materials handbooks such as the ASM Handbooks, manufacturer datasheets and the fatigue and fracture literature. I would talk with experienced engineers, machinists, quality technicians and suppliers, since they know what works in production. I would build and test prototypes and examine competing wrenches. Professional societies (ASME, SAE), short courses and a library are further resources, and I would look for a mentor who has shipped a similar product.
+I would start with primary sources: ASTM and ISO standards, materials handbooks such as the ASM Handbooks, manufacturer datasheets, and the fatigue and fracture literature. I would talk with experienced engineers, machinists, quality technicians and suppliers, since they know what works in production. I would build and test prototypes and examine competing wrenches. Professional societies (ASME, SAE), short courses, and a library are further resources, and I would look for a mentor who has shipped a similar product.
 
 **4. Why do you think that lifelong learning is essential for engineers, and how do you envision yourself approaching continuous learning throughout your career?**
 
-Materials, software, manufacturing methods and regulations keep changing, and real problems rarely look like coursework. In this project even a simple wrench required materials selection, fracture, fatigue, CAD and FEM, and the FEM revealed a stress concentration and a fatigue shortfall that the hand calculation did not show. Engineers who stop learning lose the ability to judge new designs, tools and results, including output from automated tools. I plan to keep learning by taking on projects slightly outside my comfort zone, reading technical literature regularly, pursuing relevant courses or certifications, and learning from colleagues and mentors.
+Materials, software, manufacturing methods and regulations keep changing, and real problems rarely look like coursework. In this project, even a simple wrench required materials selection, fracture, fatigue, CAD and FEM, and the FEM revealed a stress concentration and a fatigue shortfall that the hand calculation did not show. Engineers who stop learning lose the ability to judge new designs, tools, and results, including output from automated tools. I plan to keep learning by taking on projects slightly outside my comfort zone, reading technical literature regularly, pursuing relevant courses or certifications, and learning from colleagues and mentors.
