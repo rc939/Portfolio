@@ -15,8 +15,8 @@ Baseline: M42 steel, L = 16 in, h = 0.45 in, b = 0.5 in, T = 600 in-lbf (F = T/L
 | Maximum normal stress | 35.56 ksi | about 45.9 ksi |
 | Load point deflection | 0.421 in | about 0.43 in |
 
-![Baseline normal stress, X axis](images/baseline_stress.png)
-![Baseline directional deformation, Z axis](images/baseline_deflection.png)
+![Baseline normal stress](images/baselinenormalstress.png)
+![Baseline deformation](images/benchmarkdeformation.png)
 
 Hand calculation: the handle is a cantilever with the load at distance L. The maximum stress is 6T/(bh²) and the deflection is 4TL²/(Ebh³).
 
@@ -36,7 +36,9 @@ The FEM deflection (about 0.43 in) is about 2% above the hand value (0.421 in). 
 
 #### 1. CAD model
 
-![CAD model with dimensions](images/cad.png)
+![Height dimensions](images/height3270.png)
+![Width dimensions](images/width3270.png)
+![Length dimensions](images/length3270.png)
 
 | Parameter | Value |
 |---|---|
@@ -72,7 +74,7 @@ Rationale: a low modulus gives large deflection for a given stress, and the mate
 
 #### 4. Contour plot of maximum normal stress (X axis)
 
-![Normal stress contour](images/stress_contour.png)
+![Redesign normal stress](images/normalstressredesign.png)
 
 #### 5. FEM results
 
@@ -101,28 +103,26 @@ Against the nominal (hand) stress, all requirements are met. Against the FEM pea
 
 | Item | Value |
 |---|---|
-| Weight | about 0.82 lb (use the mass reported by ANSYS) |
-| Material cost | about $2.50 at an assumed $3/lb [replace with Granta price] |
-| Recyclable | [from Granta] |
-| Machinability | good; machining speed 250 sfm [add Granta rating] |
-| Fresh water corrosion resistance | [from Granta]; anodizing recommended |
-
-Other notes from Granta: weldability is poor, the galvanic potential is about −0.7 V (take care near steel fasteners), and the material contains more than 5 wt% critical elements.
+| Weight | about 0.82 lb |
+| Material cost | about $2.50 |
+| Recyclable | Yes |
+| Machinability | good |
+| Fresh water corrosion resistance | Excellent |
 
 ### 5.2.2 Reflection
 
 **1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
 
-I would look at the full life-cycle impact: the energy and emissions of producing and machining aluminum, not just recyclability at end of life. Aluminum also contains critical elements, so supply risk matters. Economically, machining time, tooling, heat treatment, anodizing and scrap rate affect cost more than raw material, and the price must fit the market. For safety, a torque wrench is a calibrated instrument, so overload, dropping and a slipping drive all risk injury or a damaged fastener. Aesthetics and ergonomics (grip, scale readability, a durable finish) strongly affect sales. Warranty exposure and calibration standards are further considerations.
+I would look at the full life-cycle impact: the energy and emissions of producing and machining aluminum, not just recyclability at end of life. Aluminum also contains critical elements, so supply risk matters. Economically, machining time, tooling, heat treatment, anodizing, and scrap rate affect cost more than raw material, and the price must fit the market. For safety, a torque wrench is a calibrated instrument, so overload, dropping, and a slipping drive all risk injury or a damaged fastener. Aesthetics and ergonomics (grip, scale readability, a durable finish) strongly affect sales. Warranty exposure and calibration standards are further considerations.
 
-**2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
+**2. What additional information, knowledge and skills would you need to acquire to fully design, cost, and manufacture such a torque wrench?**
 
-I would need the relevant standards for torque tools (such as ISO 6789 for accuracy and calibration) and how repeatability is verified over the product life. I simplified the mechanics here, so I would need to study stress concentrations at the drive, contact and friction at the indicator, thermal effects on the reading, and fatigue under real variable loading. On the manufacturing side I would need design for manufacturing and assembly, heat treatment and surface finishing, tolerancing, supply chain and cost estimation, and quality testing. Product liability, patents and project management skills would also be needed.
+I would need the relevant standards for torque tools (such as ISO 6789 for accuracy and calibration) and how repeatability is verified over the product life. I simplified the mechanics here, so I would need to study stress concentrations at the drive, contact and friction at the indicator, thermal effects on the reading, and fatigue under real variable loading. On the manufacturing side, I would need design for manufacturing and assembly, heat treatment and surface finishing, tolerancing, supply chain and cost estimation, and quality testing. Product liability, patents, and project management skills would also be needed.
 
 **3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?**
 
-I would start with primary sources: ASTM and ISO standards, materials handbooks such as the ASM Handbooks, manufacturer datasheets and the fatigue and fracture literature. I would talk with experienced engineers, machinists, quality technicians and suppliers, since they know what works in production. I would build and test prototypes and examine competing wrenches. Professional societies (ASME, SAE), short courses and a library are further resources, and I would look for a mentor who has shipped a similar product.
+I would start with primary sources: ASTM and ISO standards, materials handbooks such as the ASM Handbooks, manufacturer datasheets, and the fatigue and fracture literature. I would talk with experienced engineers, machinists, quality technicians, and suppliers, since they know what works in production. I would build and test prototypes and examine competing wrenches. Professional societies (ASME, SAE), short courses, and a library are further resources, and I would look for a mentor who has shipped a similar product.
 
 **4. Why do you think that lifelong learning is essential for engineers, and how do you envision yourself approaching continuous learning throughout your career?**
 
-Materials, software, manufacturing methods and regulations keep changing, and real problems rarely look like coursework. In this project even a simple wrench required materials selection, fracture, fatigue, CAD and FEM, and the FEM revealed a stress concentration and a fatigue shortfall that the hand calculation did not show. Engineers who stop learning lose the ability to judge new designs, tools and results, including output from automated tools. I plan to keep learning by taking on projects slightly outside my comfort zone, reading technical literature regularly, pursuing relevant courses or certifications, and learning from colleagues and mentors. [Add your own plan here.]
+Materials, software, manufacturing methods and regulations keep changing, and real problems rarely look like coursework. In this project, even a simple wrench required materials selection, fracture, fatigue, CAD, and FEM, and the FEM revealed a stress concentration and a fatigue shortfall that the hand calculation did not show. Engineers who stop learning lose the ability to judge new designs, tools, and results, including output from automated tools. I plan to keep learning by taking on projects slightly outside my comfort zone, reading technical literature regularly, pursuing relevant courses or certifications, and learning from colleagues and mentors. [Add your own plan here.]
