@@ -1,6 +1,5 @@
 # Portfolio
 
-
 ## Fluid-Mechanical Dissection
 
 ### Project Video
@@ -19,7 +18,7 @@ During the physical dissection, I primarily worked on extracting the two-stage r
 
 ## MAE 3270 Design Project: 3/8 in Drive Indicating Torque Wrench
 
-*Fall 2026. Name: [your name]. Worked with: [partner name, or "worked alone"].*
+*Fall 2026 Ryan Cruz
 
 ### 5.1 The Baseline Design
 
@@ -40,11 +39,11 @@ Hand calculation: the handle is a cantilever with the load at distance L. The ma
 
 #### 5.1.2 Questions
 
-**1. How do the FEM and hand calculated maximum normal stresses compare?**
+**1. How do the FEM and hand-calculated maximum normal stresses compare?**
 
 The FEM maximum (about 45.9 ksi) is roughly 29% higher than the hand value (35.56 ksi). Beam theory gives the nominal bending stress and ignores local geometry. In the FEM the peak occurs at the sharp corner where the drive meets the bar, where the geometry changes abruptly and the stress concentrates. The peak also depends on the mesh, because a sharp corner is a stress singularity, so refining the mesh would keep raising it. A fillet would reduce it.
 
-**2. How do the FEM and hand calculated displacements compare?**
+**2. How do the FEM and hand-calculated displacements compare?**
 
 The FEM deflection (about 0.43 in) is about 2% above the hand value (0.421 in). The beam model treats the root as perfectly rigid, but in the FEM the bar is attached to a drive that is clamped only over its upper 0.4 in, so there is some flexibility at the root. Mesh coarseness also contributes. Shear deformation is negligible for a slender bar like this.
 
