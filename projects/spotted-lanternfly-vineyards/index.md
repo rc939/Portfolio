@@ -1,7 +1,3 @@
----
-title: Proposed Solutions for Managing Spotted Lanternflies in Vineyards
----
-
 # Proposed Solutions for Managing Spotted Lanternflies in Vineyards
 
 **Team:** Lanternfly Bye-Bye
