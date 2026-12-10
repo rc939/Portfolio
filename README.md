@@ -113,16 +113,16 @@ Against the nominal (hand) stress, all requirements are met. Against the FEM pea
 | Item | Value |
 |---|---|
 | Weight | about 0.82 lb |
-| Material cost | about $2.50 |
-| Recyclable | [from Granta] |
+| Material cost | $2.57-$2.87 USD/lb |
+| Recyclable | Yes |
 | Machinability | good |
-| Fresh water corrosion resistance | [from Granta] |
+| Fresh water corrosion resistance | Excellent |
 
 ### 5.2.2 Reflection
 
 **1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
 
-I would look at the full life-cycle impact: the energy and emissions of producing and machining aluminum, not just recyclability at end of life. Aluminum also contains critical elements, so supply risk matters. Economically, machining time, tooling, heat treatment, anodizing and scrap rate affect cost more than raw material, and the price must fit the market. For safety, a torque wrench is a calibrated instrument, so overload, dropping and a slipping drive all risk injury or a damaged fastener. Aesthetics and ergonomics (grip, scale readability, a durable finish) strongly affect sales. Warranty exposure and calibration standards are further considerations.
+I would look at the full life-cycle impact: the energy and emissions of producing and machining aluminum, not just recyclability at end of life. Aluminum also contains critical elements, so supply risk matters. Economically, machining time, tooling, heat treatment, anodizing, and scrap rate affect cost more than raw material, and the price must fit the market. For safety, a torque wrench is a calibrated instrument, so overload, dropping and a slipping drive all risk injury or a damaged fastener. Aesthetics and ergonomics (grip, scale readability, a durable finish) strongly affect sales. Warranty exposure and calibration standards are further considerations.
 
 **2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
 
