@@ -58,7 +58,6 @@ The FEM deflection (about 0.43 in) is about 2% above the hand value (0.421 in). 
 | Parameter | Value |
 |---|---|
 | L (drive center to end face) | 21 in |
-| Bar length in CAD | 21.4 in |
 | h (width, Z direction) | 0.50 in |
 | b (thickness, Y direction) | 0.75 in |
 | Drive | 3/8 in square, 0.5 in tall |
